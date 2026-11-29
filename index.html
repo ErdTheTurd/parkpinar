@@ -4,38 +4,42 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Parkpin AR — pin your parking spot, then walk back to the car</title>
-  <meta name="description" content="Parkpin AR saves a pin on your iPhone when you park, then guides you back with AR arrows and a live distance. A 2D compass is used when AR is not available. Coming soon to iPhone.">
-  <meta name="theme-color" content="#c5c0b4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#2b2925" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Parkpin AR saves a pin on your iPhone when you park, then guides you back with a Find My–style arrow, a live distance, pocket taps, and an optional AR arrow. Works offline. Currently in TestFlight beta.">
+  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+  <meta name="referrer" content="no-referrer">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Parkpin AR">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Parkpin AR — pin your parking spot, then walk back to the car">
-  <meta property="og:description" content="Save a pin when you park, then follow AR arrows and a live distance back to the car. Coming soon to iPhone.">
-  <meta property="og:image" content="assets/favicon.svg">
-  <meta property="og:image:alt" content="Parkpin AR mark">
+  <meta property="og:description" content="Save a pin when you park, then follow a Find My–style guide back to the car. Works offline. Currently in TestFlight beta.">
+  <meta property="og:image" content="assets/og.png">
+  <meta property="og:image:alt" content="The Parkpin AR app icon, a white map pin on a reddish-pink square, with the words Parkpin AR and Pin your parking spot. Walk back to the car.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Parkpin AR — pin your parking spot, then walk back to the car">
-  <meta name="twitter:description" content="Save a pin when you park, then follow AR arrows and a live distance back to the car. Coming soon to iPhone.">
-  <meta name="twitter:image" content="assets/favicon.svg">
+  <meta name="twitter:description" content="Save a pin when you park, then follow a Find My–style guide back to the car. Works offline. Currently in TestFlight beta.">
+  <meta name="twitter:image" content="assets/og.png">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <nav class="nav" aria-label="Primary">
+    <nav class="nav wrap" aria-label="Primary">
       <a class="brand" href="./" aria-current="page">
-        <img class="brand-mark" src="assets/favicon.svg" width="28" height="28" alt="">
+        <img class="brand-mark" src="assets/icon-B1.svg" width="32" height="32" alt="">
         <span>Parkpin AR</span>
       </a>
       <ul class="nav-links">
-        <li><a href="./" aria-current="page">Home</a></li>
+        <li><a href="#features">Features</a></li>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>
     </nav>
@@ -45,67 +49,226 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="wordmark">Parkpin AR</p>
-          <h1>Pin the stall. Walk back to the car.</h1>
-          <p class="lede">When you park, Parkpin AR saves a pin on this iPhone. Then it guides you back with AR arrows and a live distance. If AR isn’t available, a 2D compass is used instead.</p>
+          <p class="eyebrow">In beta</p>
+          <h1>Pin your parking spot. Walk back to the car.</h1>
+          <p class="lede">When you park, save a pin on this iPhone. A Find My–style guide and a live distance walk you back. You can put the phone in your pocket, place an AR arrow in the real world, and get help with floors and indoor garages. It works offline. Your pin stays on the device.</p>
           <div class="hero-cta">
-            <p class="soon">Coming soon to iPhone</p>
+            <p class="beta-note">Currently in TestFlight beta. Not on the App Store yet.</p>
             <p class="device-note">For iPhone and iPhone Duo. Requires iOS 27.1 or later.</p>
           </div>
         </div>
 
-        <figure class="hero-figure phone">
-          <div class="phone-frame">
-            <picture>
-              <source type="image/webp" srcset="assets/screens/home-empty.webp">
-              <img src="assets/screens/home-empty.png" width="402" height="874" alt="Parkpin AR home screen. The title reads Parkpin AR. A card says no parked car is pinned. Pin my car is available; Find my car is unavailable.">
-            </picture>
-          </div>
-          <figcaption class="caption">Home, before a pin is saved</figcaption>
-        </figure>
+        <p class="hero-phones-hint">Swipe to see more screenshots.</p>
+        <div class="hero-phones">
+          <figure class="phone">
+            <div class="phone-frame">
+              <picture>
+                <source type="image/webp" media="(prefers-color-scheme: dark)" srcset="assets/screens/home-pinned-dark.webp">
+                <source type="image/png" media="(prefers-color-scheme: dark)" srcset="assets/screens/home-pinned-dark.png">
+                <source type="image/webp" srcset="assets/screens/home-pinned.webp">
+                <img src="assets/screens/home-pinned.png" width="402" height="874" alt="Parkpin AR home screen with a car pinned. The card reads Your car, 45 minutes ago, November 28, 2026 at 5:02 PM, level P2 stall A14, Near the stairwell, and Accurate to about 26 feet. Find my car and Pin a new spot buttons are available.">
+              </picture>
+            </div>
+            <figcaption class="caption">A pinned spot on the home screen</figcaption>
+          </figure>
+          <figure class="phone is-lead">
+            <div class="phone-frame">
+              <picture>
+                <source type="image/webp" srcset="assets/screens/compass-guide.webp">
+                <img src="assets/screens/compass-guide.png" width="402" height="874" alt="Parkpin AR guide screen, reddish-pink, in the style of Find My. It shows Your car, 255 feet, Ahead and to the right, and a large white arrow pointing up and to the right. A close button is in the corner.">
+              </picture>
+            </div>
+            <figcaption class="caption">The Find My–style guide</figcaption>
+          </figure>
+          <figure class="phone">
+            <div class="phone-frame">
+              <picture>
+                <source type="image/webp" srcset="assets/screens/arrived.webp">
+                <img src="assets/screens/arrived.png" width="402" height="874" alt="Parkpin AR arrival screen. The background is green. It reads You’ve arrived, This is the area of your pinned spot, with a large white circle in the lower half and a close button in the corner.">
+              </picture>
+            </div>
+            <figcaption class="caption">You’ve arrived</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <section class="features" id="features" aria-labelledby="features-title">
+    <section class="section" id="how" aria-labelledby="how-title">
       <div class="wrap">
-        <div class="features-head">
+        <div class="section-head">
+          <h2 id="how-title">How it works</h2>
+          <p>Three steps, from the stall back to the car.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <p class="step-num">01</p>
+            <figure class="phone">
+            <div class="phone-frame">
+              <picture>
+                <source type="image/webp" srcset="assets/screens/pin-composer.webp">
+                <img src="assets/screens/pin-composer.png" width="402" height="874" alt="Pin my car sheet. Location shows a horizontal accuracy of plus or minus 16 feet. Fields for Level or spot and Note, an Add a photo button, and Cancel and Save.">
+              </picture>
+            </div>
+            </figure>
+            <h3>Pin your spot</h3>
+            <p>When you park, save this iPhone’s location. You can add a level or stall, a short note, and an optional photo.</p>
+          </li>
+          <li class="step">
+            <p class="step-num">02</p>
+            <figure class="phone">
+            <div class="phone-frame">
+              <picture>
+                <source type="image/webp" srcset="assets/screens/compass-guide.webp">
+                <img src="assets/screens/compass-guide.png" width="402" height="874" alt="The guide screen again, showing 255 feet, Ahead and to the right, and a large white arrow on a reddish-pink background.">
+              </picture>
+            </div>
+            </figure>
+            <h3>Follow the guide</h3>
+            <p>A large arrow and a live distance point the way, in the style of Find My. Use View in AR to put the arrow in the real world, or stay with this 2D guide.</p>
+          </li>
+          <li class="step">
+            <p class="step-num">03</p>
+            <figure class="phone">
+            <div class="phone-frame">
+              <picture>
+                <source type="image/webp" srcset="assets/screens/arrived.webp">
+                <img src="assets/screens/arrived.png" width="402" height="874" alt="The arrival screen, green, reading You’ve arrived and This is the area of your pinned spot.">
+              </picture>
+            </div>
+            </figure>
+            <h3>You’ve arrived</h3>
+            <p>The guide turns green when you reach the area of your pin.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
           <h2 id="features-title">What it does</h2>
           <p>What is in the app today. Nothing more.</p>
         </div>
-        <ul class="feature-list">
-          <li>
-            <h3>Pin my car</h3>
-            <p>Saves this iPhone’s location. You can add a level or stall, a short note, and an optional photo of the spot.</p>
-          </li>
-          <li>
-            <h3>Find my car</h3>
-            <p>Follow AR arrows and a live distance back to the pin. A 2D compass is used when AR is not supported, the camera is off, the AR session cannot run, or you prefer it.</p>
-          </li>
-          <li>
-            <h3>Nearby, or arrived</h3>
-            <p>The guide tells you when you are nearby, and when you have arrived.</p>
-          </li>
-          <li>
-            <h3>On this iPhone</h3>
-            <p>The pin, photo, and note stay on the device. There is no account and no server. Parkpin AR does not use a map service or analytics.</p>
-          </li>
-          <li>
-            <h3>Works offline</h3>
-            <p>Pinning a spot and following the guide do not need a network connection.</p>
-          </li>
-          <li>
-            <h3>In a garage</h3>
-            <p>If the location fix is weak, you can still save the pin. A level, stall, or photo is the practical way back to the right spot.</p>
-          </li>
-        </ul>
+
+        <article class="feature">
+          <div class="feature-copy">
+            <h2>Spin 360° to calibrate</h2>
+            <p>At your car, and again when you go to find it, you can turn slowly in a full circle. Parkpin averages your location and remembers the heading so the guide stays steadier as you walk. You can skip the spin if you want to pin and go.</p>
+          </div>
+          <div class="feature-media">
+            <figure class="phone">
+            <div class="phone-frame">
+              <picture>
+                <source type="image/webp" srcset="assets/screens/scan-ring.webp">
+                <img src="assets/screens/scan-ring.png" width="402" height="874" alt="Spin 360 degrees at your car screen. Instructions say to hold the iPhone up and turn slowly in a full circle. A pink ring is filled most of the way around, with 71 percent and Keep turning in the center. Status chips read GPS plus or minus 11 feet, 12 fixes; AR map unavailable; and Calibrating heading. Save scan is dimmed, and Skip the spin is available.">
+              </picture>
+            </div>
+              <figcaption class="caption">The 360° spin at your car</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="feature is-flip">
+          <div class="feature-copy">
+            <h2>Pocket mode, with taps</h2>
+            <p>Put your iPhone in your pocket while you walk. Parkpin follows your walking direction and guides you with taps, so you don’t have to look at the screen.</p>
+            <ul class="cues">
+              <li><span class="tap">1 soft tap</span><span>Keep going</span></li>
+              <li><span class="tap">2 quick taps</span><span>Turn right</span></li>
+              <li><span class="tap">3 quick taps</span><span>Turn left</span></li>
+              <li><span class="tap">1 long buzz</span><span>Turn around</span></li>
+              <li><span class="tap">3 strong taps</span><span>You’ve arrived</span></li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <figure class="phone">
+            <div class="phone-frame">
+              <picture>
+                <source type="image/webp" srcset="assets/screens/pocket-guide.webp">
+                <img src="assets/screens/pocket-guide.png" width="402" height="874" alt="Guide screen in pocket mode. It shows 255 feet, Ahead and to the right, a badge reading Pocket mode, following your walking direction, a large white arrow, and a list of tap patterns: 1 soft tap Keep going, 2 quick taps Turn right, 3 quick taps Turn left, 1 long buzz Turn around, and 3 strong taps You’ve arrived.">
+              </picture>
+            </div>
+              <figcaption class="caption">Pocket mode on the guide</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="feature-copy">
+            <h2>View in AR</h2>
+            <p>An AR button places a large reddish-pink arrow in the real world, pointing toward your car. The arrow can change size and move side to side so it doesn’t overlap physical objects.</p>
+            <p>Steering around obstacles works best on iPhones with LiDAR. Other iPhones can still show the arrow. The 2D guide is always there if you need it.</p>
+          </div>
+          <div class="feature-media">
+            <figure class="arrow-card">
+              <picture>
+                <source type="image/webp" srcset="assets/screens/ar-arrow-g2.webp">
+                <img src="assets/screens/ar-arrow-g2.png" width="1540" height="1060" alt="A glossy reddish-pink 3D arrow, slim with a softly rounded tip and swept-back barbs, pointing down and to the right. This is a render of the arrow mesh used in View in AR.">
+              </picture>
+              <figcaption class="caption">A render of the View in AR arrow</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="feature is-flip">
+          <div class="feature-copy">
+            <h2>Floors, automatically</h2>
+            <p>You don’t have to type the floor. Parkpin uses the barometer in your iPhone to notice when you go up or down, and can tell you how many levels your car is above or below you. Elevators and ramps are both meant to work.</p>
+          </div>
+          <div class="feature-media">
+            <figure class="phone">
+            <div class="phone-frame">
+              <picture>
+                <source type="image/webp" srcset="assets/screens/floor-delta.webp">
+                <img src="assets/screens/floor-delta.png" width="402" height="874" alt="Guide screen with floor tracking. It shows 194 feet, Ahead and to the right, a badge reading Following your path, plus or minus 26 feet, the instruction Take the stairs down 1 level in 25 feet, and Your car is 1 level down, with a large white arrow.">
+              </picture>
+            </div>
+              <figcaption class="caption">Automatic floor tracking</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="feature-copy">
+            <h2>Indoor and underground garages</h2>
+            <p>GPS is often weak in a garage. If you keep Parkpin open while you walk away from the car, it follows the path you walked — your steps and turns — and guides you back along it.</p>
+            <p>It can also remember the last good location at the entrance, then pick up the trail once you’re inside. The guide still works if you close the screen into a pocket, but not after the phone locks, so leave the app open until you’re back at the car.</p>
+          </div>
+          <div class="feature-media">
+            <figure class="phone">
+            <div class="phone-frame">
+              <picture>
+                <source type="image/webp" srcset="assets/screens/indoor-trail.webp">
+                <img src="assets/screens/indoor-trail.png" width="402" height="874" alt="Guide screen following an indoor path. It shows 135 feet, Ahead and to the right, a badge reading Following your path, plus or minus 26 feet, and Turn left in 35 feet, with a large white arrow.">
+              </picture>
+            </div>
+              <figcaption class="caption">Following the path you walked</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-label="More about Parkpin AR">
+      <div class="wrap facts">
+        <article class="fact">
+          <h2>Works offline</h2>
+          <p>Pinning a spot and following the guide do not need a network connection. Floor tracking, pocket mode, and the walking trail also run on the device.</p>
+        </article>
+        <article class="fact">
+          <h2>On this iPhone</h2>
+          <p>The pin, photo, note, scan, and walking trail stay on the device. There is no account and no server. Parkpin AR does not use a map service or analytics.</p>
+        </article>
       </div>
     </section>
 
     <section class="privacy-band" aria-labelledby="privacy-title">
       <div class="wrap">
-        <h2 id="privacy-title">Privacy</h2>
-        <p>Location and the camera are used on your iPhone to pin your car and guide you back. Location is requested when you pin or find your car, not when the app opens, and only while the app is in use. Pins are stored on the device. This website does not use cookies, analytics, or other trackers.</p>
-        <p><a href="privacy.html">Read the privacy page</a></p>
+        <div class="band-card">
+          <h2 id="privacy-title">Privacy</h2>
+          <p>Location, the camera, and on-device motion — including the barometer — are used on your iPhone to pin your car and guide you back. Location is requested when you pin or find your car, not when the app opens, and only while the app is in use. Pins and trails are stored on the device. This website does not use cookies, analytics, or other trackers.</p>
+          <p><a href="privacy.html">Read the privacy page</a></p>
+        </div>
       </div>
     </section>
   </main>

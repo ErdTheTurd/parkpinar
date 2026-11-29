@@ -4,21 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy — Parkpin AR</title>
-  <meta name="description" content="Privacy information for Parkpin AR. Location and camera are used on your iPhone. Pins are saved on the device. There is no account and no analytics.">
-  <meta name="theme-color" content="#c5c0b4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#2b2925" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Privacy information for Parkpin AR. Location, camera, and on-device motion are used on your iPhone. Pins are saved on the device. There is no account and no analytics.">
+  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+  <meta name="referrer" content="no-referrer">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <nav class="nav" aria-label="Primary">
+    <nav class="nav wrap" aria-label="Primary">
       <a class="brand" href="./">
-        <img class="brand-mark" src="assets/favicon.svg" width="28" height="28" alt="">
+        <img class="brand-mark" src="assets/icon-B1.svg" width="32" height="32" alt="">
         <span>Parkpin AR</span>
       </a>
       <ul class="nav-links">
@@ -31,7 +33,7 @@
   <main id="main" class="page">
     <article class="page-narrow">
       <h1>Privacy</h1>
-      <p class="updated">Last updated November 20, 2026</p>
+      <p class="updated">Last updated November 29, 2026</p>
 
       <p>Parkpin AR is a local iPhone app. It does not have an account system, and it does not use a server. This page describes what the app uses on your device. This website does not use cookies, analytics, or other trackers.</p>
 
@@ -39,12 +41,20 @@
       <p>Parkpin AR uses your location while the app is in use to save a parking pin and to guide you back to it. It asks for When In Use access the first time you pin or find your car, not when the app opens. It does not use Always or background location. Location is used on your iPhone and is not sent to a Parkpin AR server.</p>
 
       <h2>Camera</h2>
-      <p>The camera is used for AR guidance and for an optional photo of your parking spot. If you decline camera access, you can still pin your car and follow the 2D compass, but you will not be able to take a spot photo or use AR guidance.</p>
+      <p>The camera is used for AR guidance and for an optional photo of your parking spot. View in AR uses the camera, and LiDAR where the iPhone has it, to place an arrow in the real world and steer it around objects. The 360° spin may also save an AR map of the spot on this iPhone when AR is available. If you decline camera access, you can still pin your car and follow the 2D guide, including pocket mode, but you will not be able to take a spot photo or use AR guidance.</p>
+
+      <h2>Motion, barometer, and the walking trail</h2>
+      <p>Parkpin AR uses on-device motion sensors to follow your walking direction in pocket mode, to count steps and turns for indoor guidance, and to notice heading during a 360° spin. It uses the barometer to notice when you go up or down a floor. The proximity sensor helps detect when the phone is in a pocket. These readings stay on the iPhone and are not sent to a Parkpin AR server.</p>
+      <p>Indoor garage guidance follows the path you walk only while Parkpin AR is open. It can keep running if the screen turns off in a pocket. It does not continue after the phone locks.</p>
 
       <h2>What is saved on your iPhone</h2>
-      <p>The current pin is saved on this iPhone. That includes the coordinates, horizontal accuracy, time, and any note or level and spot you add. Optional photos are saved on the device as well. Your distance-unit preference and a setting to prefer the compass are saved in the app’s settings on this iPhone.</p>
+      <p>The current pin is saved on this iPhone. That includes the coordinates, horizontal accuracy, time, and any note or level and spot you add. Optional photos are saved on the device as well. If you complete a 360° spin, the averaged location, heading, and any AR map from that scan are saved with the pin. The walking trail used for indoor guidance is also saved on the device while you are finding your car.</p>
+      <p>Your distance-unit preference and a setting to prefer the compass are saved in the app’s settings on this iPhone.</p>
       <p>Parkpin AR does not create an account. It does not include analytics, advertising, or tracking. It does not use a map service or a network server.</p>
-      <p>If you delete a pin, the pin and its photo are removed from the app’s storage. If you delete the app, iOS removes the app’s local data.</p>
+      <p>If you delete a pin, the pin, its photo, and its scan data are removed from the app’s storage. If you delete the app, iOS removes the app’s local data.</p>
+
+      <h2>Spoken directions</h2>
+      <p>Parkpin AR can speak directions using the speech synthesizer on your iPhone. It does not record or send your voice.</p>
 
       <h2>Contact</h2>
       <p>Contact info coming soon.</p>
