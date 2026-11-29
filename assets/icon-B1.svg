@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<rect width="1024" height="1024" fill="#FF3366"/>
+<defs><clipPath id="b1-far"><rect x="0" y="0" width="1024" height="764.00"/></clipPath><clipPath id="b1-near"><rect x="0" y="764.00" width="1024" height="260.00"/></clipPath></defs>
+<ellipse cx="512.00" cy="764.00" rx="244.00" ry="38.00" fill="#D92B57"/>
+<path fill="#FFFFFF" fill-rule="evenodd" clip-path="url(#b1-far)" d="M 830.00 764.00 A 318.00 112.00 0 1 1 194.00 764.00 A 318.00 112.00 0 1 1 830.00 764.00 Z M 766.00 764.00 A 254.00 48.00 0 1 1 258.00 764.00 A 254.00 48.00 0 1 1 766.00 764.00 Z"/>
+<path fill="#FFFFFF" fill-rule="evenodd" d="M 342.42 543.27 A 222.00 222.00 0 1 1 681.58 543.27 L 512.00 744.00 Z M 588.00 384.00 A 76.00 76.00 0 1 1 436.00 384.00 A 76.00 76.00 0 1 1 588.00 384.00 Z"/>
+<path fill="#FFFFFF" fill-rule="evenodd" clip-path="url(#b1-near)" d="M 830.00 764.00 A 318.00 112.00 0 1 1 194.00 764.00 A 318.00 112.00 0 1 1 830.00 764.00 Z M 766.00 764.00 A 254.00 48.00 0 1 1 258.00 764.00 A 254.00 48.00 0 1 1 766.00 764.00 Z"/>
+</svg>
