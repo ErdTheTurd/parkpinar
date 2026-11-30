@@ -183,13 +183,20 @@
             <p>It’s easier to move through a garage when you’re looking ahead, not down at a map. View in AR places a big arrow in the world in front of you, pointing to your car and steering around things, and the regular guide is still there if you’d rather use it.</p>
           </div>
           <div class="feature-media">
-            <figure class="arrow-card">
-              <picture>
-                <source type="image/webp" srcset="assets/screens/ar-arrow-g2.webp">
-                <img src="assets/screens/ar-arrow-g2.png" width="1540" height="1060" alt="A reddish-pink 3D arrow pointing down and to the right.">
-              </picture>
+            <figure class="phone">
+              <div class="phone-frame" id="ar-shot">
+                <picture>
+                  <source type="image/webp" srcset="assets/screens/ar-guide.webp">
+                  <img src="assets/screens/ar-guide.png" width="402" height="874" alt="Parkpin AR’s View in AR screen. A glossy pink 3D arrow floats in an underground parking garage, pointing ahead and to the right, above the distance to the car.">
+                </picture>
+              </div>
               <figcaption class="caption">View in AR</figcaption>
             </figure>
+            <p class="ar-try" id="ar-try" hidden>
+              <a class="ar-button" rel="ar" href="assets/ar/parkpin-arrow.usdz" id="ar-link"><img src="assets/icon-B1.svg" width="56" height="56" alt="Place the Parkpin AR arrow in your space with AR Quick Look"></a>
+              <span>Tap to place the arrow in your own space.</span>
+            </p>
+            <p class="credit">The AR screenshot is from the app’s Simulator demo, which renders the arrow over a garage photo by <a href="https://www.pexels.com/photo/underground-parking-lot-14002097/">Luis Quintero on Pexels</a>. On iPhone, View in AR uses the live camera.</p>
           </div>
         </article>
 
@@ -203,7 +210,7 @@
             <div class="phone-frame">
               <picture>
                 <source type="image/webp" srcset="assets/screens/floor-delta.webp">
-                <img src="assets/screens/floor-delta.png" width="402" height="874" alt="Parkpin AR guide showing the car is one level down.">
+                <img src="assets/screens/floor-delta.png" width="402" height="874" alt="Parkpin AR guide following your path. It says take the stairs down one level, and that your car is one level down.">
               </picture>
             </div>
               <figcaption class="caption">Every floor</figcaption>
@@ -221,7 +228,7 @@
             <div class="phone-frame">
               <picture>
                 <source type="image/webp" srcset="assets/screens/indoor-trail.webp">
-                <img src="assets/screens/indoor-trail.png" width="402" height="874" alt="Parkpin AR guide in a garage, with a large arrow and a turn ahead.">
+                <img src="assets/screens/indoor-trail.png" width="402" height="874" alt="Parkpin AR guide in a garage with no GPS, following your path, with a large arrow and a left turn ahead.">
               </picture>
             </div>
               <figcaption class="caption">Underground</figcaption>
@@ -264,5 +271,13 @@
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var a = document.createElement("a");
+      if (a.relList && a.relList.supports && a.relList.supports("ar")) {
+        document.getElementById("ar-try").hidden = false;
+      }
+    })();
+  </script>
 </body>
 </html>

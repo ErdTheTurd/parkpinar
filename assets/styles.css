@@ -498,23 +498,6 @@ button:focus-visible,
   margin-inline: auto;
 }
 
-.arrow-card {
-  margin: 0;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: calc(var(--radius) + 0.4rem);
-  padding: 0.7rem;
-  box-shadow: var(--shadow);
-}
-
-.arrow-card img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: var(--radius);
-  background: #f3f3f5;
-}
-
 .pair {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -672,4 +655,44 @@ button:focus-visible,
   .hero h1 {
     max-width: none;
   }
+}
+
+/* AR Quick Look (shown only where Safari supports rel="ar") */
+
+.ar-try {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 1.1rem 0 0;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.ar-try[hidden] {
+  display: none;
+}
+
+.ar-button {
+  display: inline-flex;
+  border-radius: 22.5%;
+  box-shadow: var(--shadow);
+}
+
+.ar-button img {
+  display: block;
+  border-radius: 22.5%;
+}
+
+.credit {
+  margin: 0.9rem auto 0;
+  max-width: 22rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.credit a {
+  color: inherit;
 }
