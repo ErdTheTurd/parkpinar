@@ -344,107 +344,14 @@ button:focus-visible,
   }
 }
 
-/* 3D tilt: the two side hero phones face the center guide.
-   Pure CSS perspective. Flattened on the mobile snap-scroll row. */
-.hero-phones {
-  perspective: 1400px;
-  perspective-origin: 50% 42%;
-  padding-top: 0.6rem;
-  padding-bottom: 1.35rem;
-}
-
-.hero-phones .phone.is-tilt {
-  --tilt-y: 0deg;
-  --tilt-x: 0deg;
-  --tilt-z: 0deg;
-  transform-style: preserve-3d;
-  /* Shadow follows the tilted silhouette, not the unrotated box. */
-  filter: drop-shadow(var(--tilt-shadow-x, 0) 28px 24px rgba(17, 17, 17, 0.2))
-    drop-shadow(var(--tilt-shadow-x, 0) 8px 8px rgba(17, 17, 17, 0.08));
-}
-
-@media (prefers-color-scheme: dark) {
-  .hero-phones .phone.is-tilt {
-    filter: drop-shadow(var(--tilt-shadow-x, 0) 28px 28px rgba(0, 0, 0, 0.5))
-      drop-shadow(var(--tilt-shadow-x, 0) 8px 10px rgba(0, 0, 0, 0.28));
-  }
-}
-
-.hero-phones .phone.is-tilt-left {
-  --tilt-y: 18deg;
-  --tilt-x: 6deg;
-  --tilt-z: -3deg;
-  --tilt-shadow-x: -22px;
-  z-index: 0;
-}
-
-.hero-phones .phone.is-tilt-right {
-  --tilt-y: -18deg;
-  --tilt-x: 6deg;
-  --tilt-z: 3deg;
-  --tilt-shadow-x: 22px;
-  z-index: 0;
-}
-
-.hero-phones .phone.is-tilt .phone-frame {
-  transform: rotateY(var(--tilt-y)) rotateX(var(--tilt-x)) rotateZ(var(--tilt-z));
-  transform-origin: 50% 62%;
-  box-shadow: none;
-  backface-visibility: hidden;
-}
-
-/* In the two-column hero the phones sit in a tighter slot, so ease the angle a little. */
-@media (min-width: 900px) and (max-width: 1199px) {
-  .hero-phones .phone.is-tilt-left {
-    --tilt-y: 14deg;
-    --tilt-x: 5deg;
-    --tilt-z: -2deg;
-  }
-
-  .hero-phones .phone.is-tilt-right {
-    --tilt-y: -14deg;
-    --tilt-x: 5deg;
-    --tilt-z: 2deg;
-  }
-}
-
-/* Mobile carousel: flatten so the snapped phones don't clip or overflow the viewport. */
-@media (max-width: 699px) {
-  .hero-phones {
-    perspective: none;
-    padding-top: 0;
-    padding-bottom: 0.4rem;
-  }
-
-  .hero-phones .phone.is-tilt {
-    filter: none;
-  }
-
-  .hero-phones .phone.is-tilt .phone-frame {
-    transform: none;
-    box-shadow: var(--shadow);
-    backface-visibility: visible;
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .hero-phones .phone.is-tilt .phone-frame {
-    transition: transform 0.45s ease;
-  }
-
-  .hero-phones .phone.is-tilt:hover .phone-frame,
-  .hero-phones .phone.is-tilt:focus-within .phone-frame {
-    transform: rotateY(var(--tilt-y)) rotateX(var(--tilt-x)) rotateZ(var(--tilt-z)) translateZ(16px);
-  }
-}
-
-@media (max-width: 699px) and (prefers-reduced-motion: no-preference) {
-  .hero-phones .phone.is-tilt .phone-frame,
-  .hero-phones .phone.is-tilt:hover .phone-frame,
-  .hero-phones .phone.is-tilt:focus-within .phone-frame {
-    transform: none;
-    transition: none;
-  }
+/* Side hero phones are pre-rendered 3D devices. No extra frame or tilt. */
+.hero-phones .phone.is-render picture,
+.hero-phones .phone.is-render img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: transparent;
+  border-radius: 0;
 }
 
 /* Section chrome */
