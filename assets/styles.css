@@ -344,6 +344,16 @@ button:focus-visible,
   }
 }
 
+/* Side hero phones are pre-rendered 3D devices. No extra frame or tilt. */
+.hero-phones .phone.is-render picture,
+.hero-phones .phone.is-render img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: transparent;
+  border-radius: 0;
+}
+
 /* Section chrome */
 
 .section {
